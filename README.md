@@ -1,4 +1,4 @@
-# aerospace-simulation-
+# aerospace-simulation
 
 DHC-2 Beaver 고정익 6DOF 동역학 모델(MATLAB/Simulink) 기반의 비행제어·유도 설계 과제입니다.
 
